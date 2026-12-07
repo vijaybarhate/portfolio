@@ -1,9 +1,9 @@
 %----------------------------------------------------------------------------------------
-% VIJAY DILIP BARHATE — FRESHER RESUME (1 PAGE)
+% VIJAY DILIP BARHATE — FRESHER RESUME (1 PAGE) — AWS Cloud Engineer oriented
 % ATS-Optimized Jake's Format
 %----------------------------------------------------------------------------------------
 
-\documentclass[letterpaper,11pt]{article}
+\documentclass[letterpaper,10pt]{article}
 
 \usepackage{latexsym}
 \usepackage[empty]{fullpage}
@@ -26,8 +26,8 @@
 \addtolength{\oddsidemargin}{-0.5in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\topmargin}{-.6in}
+\addtolength{\textheight}{1.15in}
 
 \urlstyle{same}
 \raggedbottom
@@ -36,7 +36,7 @@
 
 % Section formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
+  \vspace{-6pt}\scshape\raggedright\large
 }{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
 
 % Custom commands
@@ -46,7 +46,7 @@
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-9pt}
 }
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
@@ -84,80 +84,84 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Languages}{: Python, SQL (MySQL), Java, TypeScript, JavaScript, HTML, CSS} \\
-    \textbf{Libraries \& Frameworks}{: Pandas, Matplotlib, Seaborn, React, Tailwind CSS, Zustand, Framer Motion, GSAP} \\
-    \textbf{Tools}{: Git, GitHub, VS Code, MySQL Workbench, Vite} \\
-    \textbf{Concepts}{: Data Analysis, Data Visualization, CRUD Applications, DSA, Agile Methodologies}
+    \textbf{Cloud (AWS)}{: EC2, S3, IAM, VPC (subnets, route tables, Internet Gateway, NAT, Security Groups, NACLs), Lambda, API Gateway, DynamoDB, Amplify, CloudWatch basics, AWS CLI, VPC Flow Logs} \\
+    \textbf{Operating Systems}{: Linux (Amazon Linux) --- shell commands, file permissions, processes, services, bash scripting} \\
+    \textbf{Languages}{: Python, SQL (MySQL), Java (basics), Bash, HTML, CSS, JavaScript} \\
+    \textbf{Tools \& Libraries}{: Git, GitHub, SSH/PuTTY, VS Code, MySQL Workbench, Pandas, Matplotlib, Seaborn, scikit-learn (basics), FastAPI, Streamlit} \\
+    \textbf{Concepts}{: Cloud networking, troubleshooting, data analysis, CRUD applications, DSA, Agile}
   }}
 \end{itemize}
 
-%-----------SELECTED PROJECTS-----------
-\section{Selected Projects}
+%-----------AWS EXPERIENCE-----------
+\section{AWS / Cloud Experience}
 \resumeSubHeadingListStart
   \resumeSubheading
-    {Student Utility Hub}{\href{https://github.com/vijaybarhate/student-utility-hub}{\underline{GitHub}} $|$ \href{https://student-utility-hub-e7l.pages.dev}{\underline{Live}}}
+    {Cloud Fun Facts Generator --- Serverless AWS Project}{2026}
+    {Amplify, API Gateway, Lambda, DynamoDB, IAM, CloudWatch}{}
+    \resumeItemListStart
+      \resumeItem{Deployed a serverless web app on AWS Amplify with an API Gateway REST API and strict CORS locked to the production origin.}
+      \resumeItem{Wrote a Python Lambda function integrating a Generative AI prompt pipeline, with DynamoDB (NoSQL) storage and an IAM role scoped to least privilege; monitored via CloudWatch logs and cleaned up resources after testing.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {AWS re/Start Program --- Hands-on Cloud Labs}{2026}
+    {18 graded labs completed (1/1 each) on live AWS environments}{}
+    \resumeItemListStart
+      \resumeItem{Provisioned a VPC from scratch: public/private subnets across Availability Zones, route tables, Internet Gateway, NAT gateway, Security Groups and Network ACLs; launched EC2 instances and connected over SSH.}
+      \resumeItem{Troubleshot a broken VPC environment --- restored a missing internet route and removed an over-restrictive NACL rule --- and verified web-server connectivity end to end.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {CETSarthi --- MHT-CET College Analyzer}{}
+    {Python, FastAPI, decision engine}{Full-Stack}
+    \resumeItemListStart
+      \resumeItem{Built an evidence-driven admission recommendation platform for MHT-CET engineering students using official CAP cutoffs, fee approvals and accreditation data --- every figure sourced, unknown data shown as ``--'' instead of fabricated numbers.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {UrbanPulse AI --- Civic Complaint Triage}{}
+    {Python, LangGraph multi-agent pipeline}{AI / Backend}
+    \resumeItemListStart
+      \resumeItem{Designed a pilot-ready civic infrastructure complaint system that classifies, routes and escalates municipal issues with an 8-agent LangGraph triage pipeline plus a 2-agent verification graph.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {\href{https://cardio-guard-ai-mu.vercel.app/}{CardioGuard AI}}{}
+    {FastAPI, React, scikit-learn, Pandas}{ML Mini Project}
+    \resumeItemListStart
+      \resumeItem{Built a heart-disease risk predictor (Random Forest) with three baseline models, a confidence gauge, batch CSV scoring and a live backend health check; deployed on Render and Vercel.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {\href{https://student-utility-hub-e7l.pages.dev}{Student Utility Hub}}{}
     {Astro, React, TypeScript, Tailwind CSS, Cloudflare Pages}{Front-End \& PWA}
     \resumeItemListStart
-      \resumeItem{Developed a production-ready student utility platform featuring attendance trackers, credit-weighted SGPA/CGPA simulators, passing estimators, and Mumbai University ATKT promotion checks.}
-      \resumeItem{Integrated SEO optimization, structured JSON-LD data, sitemaps, Open Graph metadata, and Progressive Web App (PWA) configurations with offline service worker caching.}
+      \resumeItem{Developed a production academic utility suite (attendance, SGPA/CGPA projection, ATKT checks) with offline PWA caching, structured SEO metadata and CI/CD deployment on Cloudflare Pages.}
     \resumeItemListEnd
 
-  \resumeSubheading
-    {SONIVIO Music Streaming Platform}{\href{https://github.com/vijaybarhate/SONIVIO-Music-Player}{\underline{GitHub}} $|$ \href{https://vijaybarhate.github.io/SONIVIO-Music-Player}{\underline{Live}}}
-    {Astro, React, TypeScript, Tailwind CSS, Zustand, YouTube Data API v3}{Full-Stack Web Dev}
-    \resumeItemListStart
-      \resumeItem{Engineered a premium music streaming platform utilizing Astro Islands architecture (partial hydration) and Astro View Transitions to support continuous audio playback during navigation.}
-      \resumeItem{Designed a secure serverless API proxy on Cloudflare Pages to handle YouTube Data API v3 queries without exposing sensitive Google Cloud developer credentials to client browsers.}
-      \resumeItem{Implemented an optimized state management system using decoupled Zustand slices (player, queue, library) and integrated virtual list scrolling for 60FPS list rendering.}
-    \resumeItemListEnd
-
-  \resumeSubheading
-    {Student Result Analyzer}{\href{https://github.com/vijaybarhate/Student-Result-Analyzer}{\underline{GitHub}}}
-    {Python, Pandas, Matplotlib, Seaborn}{Data Analysis}
-    \resumeItemListStart
-      \resumeItem{Engineered a data analysis pipeline using Pandas to process multi-subject academic records and automatically track grade distributions, pass/fail ratios, and class statistics.}
-      \resumeItem{Integrated Matplotlib and Seaborn to generate and export publication-ready data visualizations (4 PNG reports) to communicate student metrics clearly.}
-      \resumeItem{Designed a clean, modular CLI script separation separating dataset generation and analytical report compilation.}
-    \resumeItemListEnd
-
-  \resumeSubheading
-    {Expense Tracker with SQL}{\href{https://github.com/vijaybarhate/Expense-Tracker-SQL}{\underline{GitHub}}}
-    {Python, MySQL, Tabulate, Dotenv}{Backend \& Database}
-    \resumeItemListStart
-      \resumeItem{Developed a CLI financial manager featuring full CRUD transaction logging, paginated terminal outputs using Tabulate, and interactive category and date filters.}
-      \resumeItem{Integrated a monthly budget warning system and structured MySQL queries (relational table JOINs) to construct real-time category breakdown summaries, with automated timestamped CSV exporting.}
-    \resumeItemListEnd
 \resumeSubHeadingListEnd
 
 %-----------CERTIFICATIONS & COURSES-----------
-\section{Certifications \& Courses}
-\resumeSubHeadingListStart
-  \resumeSubheading
-    {Generative AI Certification}{EduBridge (Capgemini $\times$ SAP $\times$ NSDC)}
-    {Comprehensive Generative AI Training}{Feb. 2026}
-  \resumeSubheading
-    {Generative AI Mastery Workshop}{OpenAI Academy $\times$ NxtWave}
-    {Intensive Workshop}{Sep. 2025}
-  \resumeSubheading
-    {Software Engineering Job Simulation}{Accenture via Forage}
-    {Architecture, Security, Programming, Testing \& Agile}{Jun. 2025}
-  \resumeSubheading
-    {Python Basics to Brilliance Masterclass}{Ethan's Tech Solutions}
-    {Python Development}{Apr. 2025}
-\resumeSubHeadingListEnd
+\section{Certifications \& Training}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{AICTE Internship --- Generative AI \& Agentic Systems Engineering} --- Lenovo LEAP NextGen Scholar Program $\times$ BharatCares (6-week) \hfill 2026 \\
+    \textbf{AWS Educate: Introduction to Cloud 101} --- Amazon Web Services (Digital Certificate + Credly Badge) \hfill Sep.--Oct. 2026 \\
+    \textbf{Generative AI Certification} --- EduBridge (Capgemini $\times$ SAP $\times$ NSDC) \hfill Feb. 2026 \\
+    \textbf{Generative AI Mastery Workshop} --- OpenAI Academy $\times$ NxtWave \hfill Sep. 2025 \\
+    \textbf{Software Engineering Job Simulation} --- Accenture via Forage \hfill Jun. 2025 \\
+  }}
+\end{itemize}
 
 %-----------EXTRACURRICULAR-----------
 \section{Extracurricular Activities}
-\resumeSubHeadingListStart
-  \resumeSubheading
-    {Core Member, Coding Club}{Saraswati College of Engineering}
-    {Focus on Data Analytics \& AI/ML initiatives}{2024 -- Present}
-  \resumeSubheading
-    {Smart India Hackathon (SIH) 2024}{National Level}
-    {Developed and pitched a technical government solution as part of a highly competitive team}{2024}
-  \resumeSubheading
-    {NCC Cadet}{21 MAH BN NCC Wardha, Ministry of Defence}
-    {Achieved NCC `A' Certificate with Grade A}{2019 -- 2020}
-\resumeSubHeadingListEnd
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Coding Club Core Member} --- Saraswati College of Engineering (Sep 2024 -- Dec 2025) $|$ \textbf{Smart India Hackathon 2024} national-level participant $|$ \textbf{NCC Cadet}, `A' Certificate Grade A (2019--20)
+  }}
+\end{itemize}
 
 \end{document}

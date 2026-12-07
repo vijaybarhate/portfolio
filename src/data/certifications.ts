@@ -7,6 +7,18 @@ export interface Certification {
 
 export const certifications: Certification[] = [
   {
+    title: "AWS Educate: Introduction to Cloud 101",
+    issuer: "Amazon Web Services",
+    date: "Oct 2026",
+    description: "Digital Certificate + Credly Training Badge"
+  },
+  {
+    title: "AICTE Internship: Generative AI & Agentic Systems Engineering",
+    issuer: "Lenovo LEAP NextGen Scholar Program × BharatCares",
+    date: "2026",
+    description: "6-week internship (prompt engineering, RAG, agentic AI)"
+  },
+  {
     title: "Generative AI Certification",
     issuer: "EduBridge (Capgemini × SAP × NSDC)",
     date: "Feb 2026"
@@ -40,5 +52,23 @@ export const certifications: Certification[] = [
     title: "Alpha | DSA with Java",
     issuer: "Apna College",
     date: "2023"
+  }
+];
+
+export const activities = [
+  {
+    role: "Core Member",
+    organization: "Coding Club, Saraswati College of Engineering",
+    focus: "Data Analytics & AI/ML focus"
+  },
+  {
+    role: "Participant",
+    organization: "Smart India Hackathon (SIH) 2024",
+    focus: "National-level government hackathon"
+  },
+  {
+    role: "NCC Cadet",
+    organization: "21 MAH BN NCC Wardha",
+    focus: "NCC ‘A’ Certificate with Grade A"
   }
 ];

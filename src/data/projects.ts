@@ -12,6 +12,30 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "cetsarthi",
+    title: "CETSarthi - MHT-CET College Analyzer",
+    description: "Evidence-driven admission recommendation platform for MHT-CET engineering students, built on official CAP cutoffs, fee approvals and accreditation records. Every figure is sourced; unavailable data is shown as unknown instead of being fabricated.",
+    stack: ["Python", "FastAPI", "Decision Engine"],
+    features: [
+      "Rank-to-college matching from official CAP cutoff data",
+      "Evidence-sourced fee and accreditation records",
+      "Unknown > Incorrect data policy (never fabricates figures)"
+    ],
+    githubUrl: "https://github.com/vijaybarhate/mhtcet-college-analyzer"
+  },
+  {
+    id: "urbanpulse",
+    title: "UrbanPulse AI - Civic Complaint Triage",
+    description: "Pilot-ready civic infrastructure complaint triage system that classifies, routes, escalates and tracks municipal issues using an 8-agent LangGraph pipeline plus a 2-agent verification graph.",
+    stack: ["Python", "LangGraph", "Multi-Agent AI"],
+    features: [
+      "8-agent triage pipeline",
+      "2-agent verification graph",
+      "Real-time complaint tracking"
+    ],
+    githubUrl: "https://github.com/vijaybarhate/urbanpulse"
+  },
+  {
     id: "student-utility-hub",
     title: "Student Utility Hub",
     description: "Premium, distraction-free suite of academic calculators for Indian college students, featuring attendance tracking, SGPA/CGPA projection, ATKT eligibility audits, and theory passing calculators.",
@@ -26,8 +50,7 @@ export const projects: Project[] = [
       "Offline PWA Support & Cache API"
     ],
     githubUrl: "https://github.com/vijaybarhate/student-utility-hub",
-    liveUrl: "https://student-utility-hub-e7l.pages.dev",
-    image: "/portfolio/images/work/suh.webp",
+    liveUrl: "https://student-utility-hub-e7l.pages.dev"
   },
   {
     id: "sonivio",
@@ -44,8 +67,7 @@ export const projects: Project[] = [
       "Time-Based Dynamic Greetings"
     ],
     githubUrl: "https://github.com/vijaybarhate/SONIVIO-Music-Player",
-    liveUrl: "https://vijaybarhate.github.io/SONIVIO-Music-Player/",
-    image: "/portfolio/images/work/sonivio.webp",
+    liveUrl: "https://vijaybarhate.github.io/SONIVIO-Music-Player/"
   },
   {
     id: "traffic-control",
