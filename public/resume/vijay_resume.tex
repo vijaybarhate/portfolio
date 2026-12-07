@@ -89,22 +89,22 @@
   }}
 \end{itemize}
 
-%-----------AWS EXPERIENCE-----------
-\section{AWS / Cloud Experience}
+%-----------AWS PROJECTS & LABS-----------
+\section{AWS Projects \& Labs}
 \resumeSubHeadingListStart
   \resumeSubheading
     {Cloud Fun Facts Generator - Serverless AWS Project}{2026}
     {Amplify, API Gateway, Lambda, DynamoDB, IAM, CloudWatch}{}
     \resumeItemListStart
-      \resumeItem{Deployed a serverless web app on AWS Amplify with an API Gateway REST API and strict CORS locked to the production origin.}
-      \resumeItem{Wrote a Python Lambda function with a Generative AI prompt pipeline, DynamoDB storage and a least-privilege IAM role; monitored via CloudWatch and cleaned up resources after testing.}
+      \resumeItem{Deployed a serverless web app on AWS Amplify, connecting it to a Python backend through an API Gateway REST API with CORS restricted to the frontend domain.}
+      \resumeItem{Wrote a Python Lambda function that calls a Generative AI API and stores results in DynamoDB, with an IAM execution role scoped to that single table; used CloudWatch logs for debugging and removed the stack after testing.}
     \resumeItemListEnd
   \resumeSubheading
     {AWS re/Start Program - Hands-on Cloud Labs}{2026}
     {VPC, EC2, S3, IAM, Linux administration on live AWS environments}{}
     \resumeItemListStart
-      \resumeItem{Provisioned a VPC from scratch: public/private subnets across Availability Zones, route tables, Internet Gateway, NAT gateway, Security Groups and Network ACLs; launched EC2 instances and connected over SSH.}
-      \resumeItem{Troubleshot a broken VPC environment - restored a missing internet route and removed an over-restrictive NACL rule - and verified web-server connectivity end to end.}
+      \resumeItem{Built a VPC in hands-on labs: public and private subnets in separate Availability Zones, route tables, Internet Gateway, NAT gateway, Security Groups and Network ACLs; launched EC2 instances and connected over SSH.}
+      \resumeItem{Diagnosed a web server that would not load: the public route table had no 0.0.0.0/0 route to the Internet Gateway and a NACL rule was blocking traffic; corrected both and confirmed the page loaded.}
     \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -113,30 +113,30 @@
 \resumeSubHeadingListStart
   \resumeSubheading
     {\href{https://mhtcet-college-analyzer.vercel.app/}{CETSarthi - MHT-CET College Analyzer}}{Full-Stack}
-    {Python, FastAPI, decision engine}{}
+    {Python, FastAPI, web frontend}{}
     \resumeItemListStart
-      \resumeItem{Built an admission recommendation platform for MHT-CET engineering students using official CAP cutoffs, fee approvals and accreditation data, with a FastAPI backend and a rule-based college-matching engine.}
+      \resumeItem{Built an admission recommendation platform for MHT-CET engineering students using official CAP cutoff, fee approval and accreditation data, with a FastAPI backend and rule-based filtering logic.}
     \resumeItemListEnd
 
   \resumeSubheading
     {\href{https://urban-pulse-eight.vercel.app/}{UrbanPulse AI - Civic Complaint Triage}}{AI / Backend}
-    {Python, LangGraph multi-agent pipeline}{}
+    {Python, LangGraph multi-agent workflow}{}
     \resumeItemListStart
-      \resumeItem{Designed a pilot-ready civic infrastructure complaint system that classifies, routes and escalates municipal issues with an 8-agent LangGraph triage pipeline plus a 2-agent verification graph.}
+      \resumeItem{Built a civic complaint triage prototype that classifies and routes municipal issues using a LangGraph multi-agent workflow, with a separate verification step that checks each classification before routing.}
     \resumeItemListEnd
 
   \resumeSubheading
     {\href{https://cardio-guard-ai-mu.vercel.app/}{CardioGuard AI}}{ML Mini Project}
     {FastAPI, React, scikit-learn, Pandas}{}
     \resumeItemListStart
-      \resumeItem{Built a heart-disease risk predictor (Random Forest) with three baseline models, a confidence gauge, batch CSV scoring and a live backend health check; deployed on Render and Vercel.}
+      \resumeItem{Built a heart-disease risk predictor using a Random Forest model compared against three baseline models, with single-patient and batch-CSV scoring; FastAPI backend on Render, React frontend on Vercel.}
     \resumeItemListEnd
 
   \resumeSubheading
     {\href{https://student-utility-hub-e7l.pages.dev}{Student Utility Hub}}{Front-End \& PWA}
     {Astro, React, TypeScript, Tailwind CSS, Cloudflare Pages}{}
     \resumeItemListStart
-      \resumeItem{Developed a production academic utility suite (attendance, SGPA/CGPA projection, ATKT checks) with offline PWA caching, structured SEO metadata and CI/CD deployment on Cloudflare Pages.}
+      \resumeItem{Built an academic utility web app (attendance, SGPA/CGPA projection, ATKT checks) as an installable PWA with offline caching, deployed to Cloudflare Pages through Git-based CI.}
     \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -147,7 +147,6 @@
     \textbf{AICTE Internship - Generative AI \& Agentic Systems Engineering} - Lenovo LEAP $\times$ BharatCares \hfill 2026 \\
     \textbf{AWS Educate: Introduction to Cloud 101} - Amazon Web Services (Digital Certificate + Credly Badge) \hfill Sep.-Oct. 2026 \\
     \textbf{Generative AI Certification} - EduBridge (Capgemini $\times$ SAP $\times$ NSDC) \hfill Feb. 2026 \\
-    \textbf{Generative AI Mastery Workshop} - OpenAI Academy $\times$ NxtWave \hfill Sep. 2025 \\
     \textbf{Software Engineering Job Simulation} - Accenture via Forage \hfill Jun. 2025
   }}
 \end{itemize}
