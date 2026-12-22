@@ -98,11 +98,11 @@
     \resumeItemListEnd
   \resumeSubheading
     {\href{https://urban-pulse-eight.vercel.app/}{UrbanPulse AI - Civic Complaint Triage}}{}
-    {Python, LangGraph (8 agents)}{}
+    {Python, LangGraph, Gemini API}{}
     \resumeItemListStart
-      \resumeItem{Built a civic infrastructure complaint triage system with an 8-agent LangGraph pipeline that classifies, prioritizes and routes issues to the right department.}
-      \resumeItem{Added a separate verification stage that checks each classification before routing, so routing does not depend on unverified model output.}
-      \resumeItem{Wrote health smoke tests and QA checks for the pipeline.}
+      \resumeItem{Built a civic infrastructure complaint triage system with an 8-agent LangGraph pipeline (vision, dedup, priority, routing, escalation) that classifies and routes issues to the right department, with a rule-based fallback.}
+      \resumeItem{Added a 2-agent verification graph that reviews tickets on resolution, including before/after photo checks.}
+      \resumeItem{Streamed live agent traces over SSE and wrote health smoke tests and QA checks for the pipeline.}
     \resumeItemListEnd
   \resumeSubheading
     {Cloud Fun Facts Generator - Serverless AWS}{}
