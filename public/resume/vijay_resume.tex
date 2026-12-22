@@ -52,6 +52,7 @@
     \small +91 9119546691 | \href{mailto:barhatevinay7777@gmail.com}{barhatevinay7777@gmail.com} | Kharghar, Navi Mumbai \\
     \href{https://linkedin.com/in/vijay-barhate}{linkedin.com/in/vijay-barhate} | \href{https://github.com/vijaybarhate}{github.com/vijaybarhate} | \href{https://vijaybarhate.github.io/portfolio}{vijaybarhate.github.io/portfolio}
 \end{center}
+{\small \centering Computer Engineering student (2027) building AI, full-stack and cloud applications with Python, FastAPI and AWS. \par}
 
 %-----------EDUCATION-----------
 \section{Education}
@@ -67,11 +68,11 @@
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    \textbf{Languages}{: Python, SQL (MySQL), Bash, Java (basics), JavaScript, HTML, CSS} \\
-    \textbf{AI/ML \& Data}{: Pandas, Matplotlib, Seaborn, scikit-learn (basics), data analysis} \\
-    \textbf{Web \& Backend}{: FastAPI, Streamlit, CRUD applications} \\
-    \textbf{Cloud \& DevOps}{: AWS (EC2, S3, IAM, VPC, Lambda, API Gateway, DynamoDB, Amplify, CloudWatch (basics), AWS CLI, VPC Flow Logs), Linux (Amazon Linux - shell, permissions, processes, bash scripting), SSH/PuTTY, cloud networking, troubleshooting} \\
-    \textbf{Tools \& Practices}{: Git, GitHub, VS Code, MySQL Workbench, DSA, Agile}
+    \textbf{Languages}{: Python, SQL (MySQL), Bash, JavaScript, HTML, CSS} \\
+    \textbf{AI/ML \& Data}{: scikit-learn, Pandas, Matplotlib, Seaborn, LangGraph, model evaluation, data analysis} \\
+    \textbf{Web \& Backend}{: FastAPI, REST APIs, JSON, React, Streamlit} \\
+    \textbf{Cloud \& DevOps}{: AWS (EC2, S3, IAM, VPC, Lambda, API Gateway, DynamoDB, Amplify, CloudWatch, AWS CLI, VPC Flow Logs), Linux (Amazon Linux), Git, GitHub, SSH/PuTTY, cloud networking, troubleshooting} \\
+    \textbf{Tools \& Practices}{: VS Code, MySQL Workbench, DSA, Agile}
   }}
 \end{itemize}
 
@@ -79,44 +80,37 @@
 \section{Projects}
 \resumeSubHeadingListStart
   \resumeSubheading
-    {CardioGuard AI - Heart-Disease Risk Predictor}{}
-    {FastAPI, React, scikit-learn, Pandas}{}
-    \resumeItemListStart
-      \resumeItem{Built a heart-disease risk predictor with a Random Forest compared against three baseline models, supporting single-patient and batch-CSV scoring.}
-      \resumeItem{Deployed a FastAPI backend on Render and a React frontend on Vercel.}
-    \resumeItemListEnd
-  \resumeSubheading
-    {UrbanPulse AI - Civic Complaint Triage}{}
+    {\href{https://urban-pulse-eight.vercel.app/}{UrbanPulse AI - Civic Complaint Triage}}{}
     {Python, LangGraph multi-agent workflow}{}
     \resumeItemListStart
-      \resumeItem{Built a civic complaint triage prototype that classifies and routes municipal issues with a LangGraph multi-agent workflow.}
+      \resumeItem{Built a civic complaint triage prototype that classifies, prioritizes and routes municipal issues with a LangGraph multi-agent workflow.}
       \resumeItem{Added a separate verification step that checks each classification before routing.}
     \resumeItemListEnd
   \resumeSubheading
-    {CETSarthi - MHT-CET College Analyzer}{}
+    {Cloud Fun Facts Generator - Serverless AWS Project}{}
+    {Amplify, API Gateway, Lambda, DynamoDB, IAM, CloudWatch}{}
+    \resumeItemListStart
+      \resumeItem{Deployed a serverless web app on AWS Amplify, connected to a Python backend through an API Gateway REST API with CORS restricted to the frontend domain.}
+      \resumeItem{Wrote a Python Lambda that calls a Generative AI API and stores results in DynamoDB with an IAM role scoped to that single table; used CloudWatch logs for debugging.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {\href{https://cardio-guard-ai-mu.vercel.app/}{CardioGuard AI - Heart-Disease Risk Predictor}}{}
+    {FastAPI, React, scikit-learn, Pandas}{}
+    \resumeItemListStart
+      \resumeItem{Built a heart-disease risk predictor on the UCI Heart Disease (Cleveland) dataset (\textasciitilde{}918 rows), comparing Logistic Regression, SVM, Decision Tree and Random Forest, with single-patient and batch-CSV scoring.}
+      \resumeItem{Deployed a FastAPI backend on Render and a React frontend on Vercel.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {\href{https://mhtcet-college-analyzer.vercel.app/}{CETSarthi - MHT-CET College Analyzer}}{}
     {Python, FastAPI, web frontend}{}
     \resumeItemListStart
       \resumeItem{Built an admission recommendation platform for MHT-CET engineering students using official CAP cutoff, fee-approval and accreditation data, with a FastAPI backend and rule-based filtering logic.}
     \resumeItemListEnd
   \resumeSubheading
-    {Cloud Fun Facts Generator - Serverless AWS Project}{2026}
-    {Amplify, API Gateway, Lambda, DynamoDB, IAM, CloudWatch}{}
-    \resumeItemListStart
-      \resumeItem{Deployed a serverless web app on AWS Amplify, connected to a Python backend through an API Gateway REST API with CORS restricted to the frontend domain.}
-      \resumeItem{Wrote a Python Lambda that calls a Generative AI API and stores results in DynamoDB with an IAM role scoped to that single table; debugged with CloudWatch logs and removed the stack after testing.}
-    \resumeItemListEnd
-  \resumeSubheading
-    {Student Utility Hub - Academic PWA}{}
+    {\href{https://student-utility-hub-e7l.pages.dev}{Student Utility Hub - Academic PWA}}{}
     {Astro, React, TypeScript, Tailwind CSS, Cloudflare Pages}{}
     \resumeItemListStart
-      \resumeItem{Built an academic utility app (attendance, SGPA/CGPA projection, ATKT checks) as an installable PWA with offline caching, deployed through Git-based CI.}
-    \resumeItemListEnd
-  \resumeSubheading
-    {AWS re/Start - Hands-on Cloud Labs}{2026}
-    {VPC, EC2, S3, IAM, Linux administration}{}
-    \resumeItemListStart
-      \resumeItem{Provisioned a VPC with public and private subnets in separate Availability Zones, route tables, Internet Gateway, NAT gateway, Security Groups and NACLs; launched EC2 instances and connected over SSH.}
-      \resumeItem{Diagnosed a web server that would not load - a missing 0.0.0.0/0 route to the Internet Gateway and a blocking NACL rule - fixed both and confirmed the page loaded.}
+      \resumeItem{Built a local-first academic PWA (CGPA converter, ATKT helper, exam and marks trackers) with browser storage, offline caching and Git-based CI on Cloudflare Pages.}
     \resumeItemListEnd
 \resumeSubHeadingListEnd
 
@@ -127,7 +121,8 @@
     AICTE Internship - Generative AI \& Agentic Systems Engineering - Lenovo LEAP x BharatCares | 2026 \\
     AWS Educate: Introduction to Cloud 101 - Amazon Web Services (Digital Certificate + Credly Badge) | Sep - Oct 2026 \\
     Generative AI Certification - EduBridge (Capgemini x SAP x NSDC) | Feb 2026 \\
-    Software Engineering Job Simulation - Accenture via Forage | Jun 2025
+    Software Engineering Job Simulation - Accenture via Forage | Jun 2025 \\
+    AWS re/Start - Hands-on Cloud Labs: VPC, EC2, Linux; diagnosed and fixed a non-loading web server | 2026
   }}
 \end{itemize}
 
@@ -135,7 +130,8 @@
 \section{Extracurricular Activities}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-    Coding Club Core Member (Sep 2024 - Dec 2025) | Smart India Hackathon 2024 national-level participant | NCC Cadet, 'A' Certificate Grade A (21 MAH BN NCC Wardha, Ministry of Defence)
+    Coding Club Core Member (Sep 2024 - Dec 2025) | Smart India Hackathon 2024 national-level participant \\
+    NCC Cadet, 'A' Certificate Grade A - 21 MAH BN NCC Wardha, Ministry of Defence
   }}
 \end{itemize}
 
